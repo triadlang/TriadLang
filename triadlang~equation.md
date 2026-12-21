@@ -1149,3 +1149,8 @@ Running this script should print three lines, one per mode. In `linear`, `norm` 
 | $\kappa$ | cross-substrate coupling | 11.1 |
 
 ---
+
+TriadLang Proprietary License
+
+Copyright © 2026~2027 TriadLang.
+All rights reserved.
