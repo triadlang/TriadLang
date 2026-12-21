@@ -1,6 +1,4 @@
-# Triad Equation — Mathematical and Algorithmic Reference
-
-**Version 1.0.** A self-contained technical specification of the equation, the numerical scheme used to integrate it, the implementation, the ablation modes used as controls, the validation protocol, the observables, and the parameter regimes. Reproducible end-to-end from this document alone.
+# Triad Equation ~ Mathematical and Algorithmic Reference
 
 ---
 
@@ -50,7 +48,7 @@ The signs of $\Lambda$ and $\lambda_j$ define the dynamical regime. The conventi
 - $\lambda_j < 0$: attractive memory wells (memory enhances $|\Psi|^2$ where it has already been high). $\lambda_j > 0$: repulsive memory (memory suppresses returning to previously occupied regions).
 - The sign of $\lambda_j$ relative to $\Lambda$ determines whether memory acts with or against the cubic. **Anti-collapse regime**: $\Lambda < 0$ with $\lambda_j > 0$ (memory opposes self-trapping). **Structure-forming regime**: $\Lambda < 0$ with $\lambda_j < 0$ in an external well (memory deepens carved channels).
 
-The sign choice is constitutive of the regime under study; defaults in §A.3 specify both options.
+The sign choice is constitutive of the regime under study; defaults in A.3 specify both options.
 
 ### 0.4 Spatial dimension
 
@@ -853,7 +851,7 @@ Asymptotic structural quantities are robust across seeds; transient timing is se
 A reproducible run reports:
 
 1. Full parameter set (every entry in §0.2 and §10.1, or whichever regime is used).
-2. Solver version and validation status (§7).
+2. Solver version and validation status (7).
 3. Seed list and number of seeds.
 4. Scalar observables with seed-mean ± seed-std.
 5. At least one time-resolved diagnostic plot.
@@ -911,7 +909,7 @@ Full collective ($N$-ring with $K$ input segments): $N \times K \times$ single-i
 
 ---
 
-## Appendix A — Default parameter sets
+## Appendix A ~ Default parameter sets
 
 ### A.1 1D B0 (structure-forming, canonical reference)
 
@@ -980,7 +978,7 @@ Match this against $\lambda_j = (0, 0)$ for the no-memory collapse trajectory.
 
 ---
 
-## Appendix B — RNG conventions
+## Appendix B ~ RNG conventions
 
 Use `numpy.random.default_rng(seed)` (NumPy ≥ 1.17). The reference solver passes the seed through `PsiParams.seed` and creates the generator once at the start. Per-step calls use `rng.standard_normal(N)`; two such calls per step (real and imaginary part of $\xi$).
 
@@ -990,7 +988,7 @@ For exact reproducibility, the seed and the NumPy version must be reported; bit-
 
 ---
 
-## Appendix C — Validation reference numbers
+## Appendix C ~ Validation reference numbers
 
 For the 1D B0 configuration (Appendix A.1) at the default seed:
 
@@ -1014,7 +1012,7 @@ These numbers serve as a sanity check; any new implementation should produce res
 
 ---
 
-## Appendix D — Reference code skeleton
+## Appendix D ~ Reference code skeleton
 
 A minimal self-contained reference. This is the 1D solver in roughly 80 lines; 3D extension follows §5.
 
@@ -1126,30 +1124,28 @@ Running this script should print three lines, one per mode. In `linear`, `norm` 
 
 ---
 
-## Appendix E — Notation index
+## Appendix E ~ Notation index
 
 | Symbol | First defined | Section |
 |---|---|---|
-| $\Psi$ | wavefunction | §0.1 |
+| $\Psi$ | wavefunction | 0.1 |
 | $\rho$ | density $|\Psi|^2$ | §0.1 |
-| $y_j$ | memory field, mode $j$ | §0.1, §1.2 |
-| $V_{\text{ext}}$ | external potential | §0.1, §2.6 |
-| $V_{\text{mem}}$ | memory potential | §0.1, §1.2 |
-| $\eta$ | stochastic forcing | §0.1, §1.3 |
-| $\hbar, m$ | quantum scales | §0.2 |
-| $\Lambda$ | cubic coupling | §0.2, §2.2 |
-| $\alpha, \sigma$ | fractional Laplacian | §0.2, §2.4 |
-| $\Gamma$ | dissipation | §0.2, §2.5 |
-| $\nu_j, \lambda_j$ | memory parameters | §0.2, §2.3 |
-| $f_{\text{FDT}} = 2\gamma_0 k_B T$ | noise amplitude | §0.2, §1.3 |
-| $M$ | number of memory modes | §0.2 |
-| $D$ | spatial dimension | §0.4 |
-| $L, N, dx, dt$ | grid parameters | §0.5, §3.7 |
-| $k_*$ | dominant wavenumber | §8.3 |
-| IPR | inverse participation ratio | §8.1 |
-| $C(t)$ | crystallinity | §8.3 |
-| $\kappa$ | cross-substrate coupling | §11.1 |
+| $y_j$ | memory field, mode $j$ | §0.1, 1.2 |
+| $V_{\text{ext}}$ | external potential | 0.1, §2.6 |
+| $V_{\text{mem}}$ | memory potential | 0.1, §1.2 |
+| $\eta$ | stochastic forcing | 0.1, 1.3 |
+| $\hbar, m$ | quantum scales | 0.2 |
+| $\Lambda$ | cubic coupling | 0.2, 2.2 |
+| $\alpha, \sigma$ | fractional Laplacian | 0.2, 2.4 |
+| $\Gamma$ | dissipation | 0.2, 2.5 |
+| $\nu_j, \lambda_j$ | memory parameters | 0.2, 2.3 |
+| $f_{\text{FDT}} = 2\gamma_0 k_B T$ | noise amplitude | 0.2, 1.3 |
+| $M$ | number of memory modes | 0.2 |
+| $D$ | spatial dimension | 0.4 |
+| $L, N, dx, dt$ | grid parameters | 0.5, 3.7 |
+| $k_*$ | dominant wavenumber | 8.3 |
+| IPR | inverse participation ratio | 8.1 |
+| $C(t)$ | crystallinity | 8.3 |
+| $\kappa$ | cross-substrate coupling | 11.1 |
 
 ---
-
-*End of reference.*
