@@ -12,3 +12,4 @@ By Group ÖÜ
 ---
 
 TriadLang Proprietary License ©
+it is not a company
