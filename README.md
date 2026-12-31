@@ -3,6 +3,8 @@
 
 before speaking? before the language? before symbols? before labels? before science?
 
+♰
+
 <img width="2172" height="724" alt="tri" src="https://github.com/user-attachments/assets/f9d4ffac-34c1-4a99-817b-5a0e78a19c89" />
 
 
